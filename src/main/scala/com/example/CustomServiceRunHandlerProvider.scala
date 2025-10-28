@@ -38,5 +38,6 @@ object CustomServiceRunHandler {
 
     override def canDebug(list: util.List[_ <: BuildTarget]): Boolean = {
       list.asScala.exists(_.getKind.getKindString.contains("my_custom_service"))
+    }
   }
 }
