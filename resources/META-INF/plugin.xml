@@ -18,7 +18,7 @@
 
     <extensions defaultExtensionNs="org.jetbrains.bazel">
         <runHandlerProvider
-                implementation="com.example.CustomServiceRunHandler$CustomServiceRunHandlerProvider"
+                implementation="com.example.CustomServiceRunHandlerProvider"
                 order="before JvmRunHandlerProvider"
         />
         <targetKindProvider implementation="com.example.CustomServiceBazelRules"/>
